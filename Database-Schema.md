@@ -1,1 +1,1 @@
-Test
+Global Market.png
