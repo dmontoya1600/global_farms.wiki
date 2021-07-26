@@ -3,8 +3,8 @@ Welcome to the global_farms wiki! A platform where farmers can put up their farm
 ## [Database Schema](https://github.com/dmontoya1600/global_farms/wiki/Database-Schema)
 Schema of the PostgresQL database
 
-## [Frontend Routes](https://github.com/dmontoya1600/group-project-12/wiki/Frontend-Routes)
-Routes that return an HTML page that the user can interact with
+## [User Stories](https://github.com/dmontoya1600/group-project-12/wiki/User-Stories)
+List of user stories for each feature
 
 ## [MVP Featured Lists](https://github.com/dmontoya1600/global_farms/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP
