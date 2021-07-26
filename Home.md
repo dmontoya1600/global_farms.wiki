@@ -6,5 +6,5 @@ Schema of the PostgresQL database
 ## [Frontend Routes](https://github.com/dmontoya1600/group-project-12/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with
 
-## [MVP Featured Lists](https://github.com/dmontoya1600/group-project-12/wiki/Feature-List)
+## [MVP Featured Lists](https://github.com/dmontoya1600/global_farms/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP
