@@ -3,7 +3,7 @@ Welcome to the global_farms wiki! A platform where farmers can put up their farm
 ## [Database Schema](https://github.com/dmontoya1600/global_farms/wiki/Database-Schema)
 Schema of the PostgresQL database
 
-## [User Stories](https://github.com/dmontoya1600/group-project-12/wiki/User-Stories)
+## [User Stories](https://github.com/dmontoya1600/global_farms/wiki/User-Stories)
 List of user stories for each feature
 
 ## [MVP Featured Lists](https://github.com/dmontoya1600/global_farms/wiki/Feature-List)
