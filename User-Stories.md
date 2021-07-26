@@ -10,6 +10,10 @@
 * See buy and sell options with price specification.
 * See page details such as farm name, location, average-yield, and farm owner. 
 
+### As a user i would like to be able to rate the farm
+* See average rating 
+* Give the farm a rating based on how good of a buy it is.
+
 ## Search
 ### As a user I would like to be able to search for farms
 * Type into a search bar to get a list of farms filtered by name, location, rating, or average yield. 
