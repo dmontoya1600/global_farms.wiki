@@ -1,0 +1,1 @@
+![](https://github.com/dmontoya1600/global_farms/blob/main/wireframe_global_farms.jpg)
