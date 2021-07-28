@@ -2,3 +2,4 @@
 
 ## Edits
 * user now only has username and no full name columns
+* farm wallet now has an averageSharePrice column
